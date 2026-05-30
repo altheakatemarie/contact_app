@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact App CRUD API</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-wrapper">
+    <div class="header">
+        <h1>Contact Manager</h1>
+        <p>Save, organize, update, and delete your contacts easily.</p>
+    </div>
+
+    <div class="card">
+        <h2>Add New Contact</h2>
+
+        <form id="contactForm">
+            <input type="hidden" id="id">
+
+            <div class="form-grid">
+                <input type="text" id="name" placeholder="Full Name" required>
+                <input type="text" id="phone" placeholder="Phone Number" required>
+                <input type="email" id="email" placeholder="Email Address" required>
+                <input type="text" id="address" placeholder="Address" required>
+            </div>
+
+            <button type="submit" id="submitBtn">Add Contact</button>
+        </form>
+    </div>
+
+    <div class="card">
+        <div class="list-header">
+            <div>
+                <h2>Contact List</h2>
+                <p>All saved contacts will appear here.</p>
+            </div>
+            <span id="contactCount">Total Contacts: 0</span>
+        </div>
+
+        <input type="text" id="searchInput" placeholder="Search by name, phone, or email">
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Phone</th>
+                    <th>Email</th>
+                    <th>Address</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="contactTable"></tbody>
+        </table>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
